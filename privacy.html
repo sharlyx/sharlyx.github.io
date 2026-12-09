@@ -21,7 +21,7 @@
 
     <section id="en">
       <h1>Privacy Policy</h1>
-      <p class="date">Effective December 7, 2026</p>
+      <p class="date">Effective December 10, 2026</p>
 
       <p>Sharlyx is a Windows app for moving files between your PC and Android phones. It is built to keep your files and information on your own devices. This policy explains what it handles and why.</p>
 
@@ -36,6 +36,7 @@
       <ul>
         <li><b>Your PC's name.</b> Sharlyx announces your PC's name on your local network so your phones can find it. Phones nearby announce their own names the same way, and Sharlyx shows them to you.</li>
         <li><b>Bluetooth.</b> While you are sending, Sharlyx uses Bluetooth Low Energy to signal nearby phones to show up. The signal holds a random identifier, not your name or any personal data.</li>
+        <li><b>No shared network.</b> When your PC and the phone are not on the same network, Sharlyx connects to the phone over Bluetooth. The phone may then open a Wi-Fi hotspot for the transfer, and your PC joins it for that transfer only; Windows forgets that network when the transfer ends. The files themselves still go straight between the two devices.</li>
         <li><b>Transfers.</b> Files and text go directly between your PC and the phone, encrypted with the Quick Share protocol. A PIN on both screens lets you check you're connected to the right device. Nothing passes through Sharlyx's makers or any other third party.</li>
         <li><b>QR code.</b> When you choose to send with a QR code, the code holds a one-time key that is used only to connect your phone to your PC.</li>
       </ul>
@@ -45,18 +46,18 @@
 
       <h2>Stored on your PC</h2>
       <p><b>Received files</b> are saved in the folder you choose: <code>C:\Users\&lt;you&gt;\Downloads\Sharlyx</code> unless you change it.</p>
-      <p>Sharlyx also keeps two small files of its own, only on your PC, in <code>C:\Users\&lt;you&gt;\AppData\Roaming\Sharlyx</code>:</p>
+      <p>Sharlyx also keeps two small files of its own, only on your PC, in its app data folder:</p>
       <ul>
-        <li><b>Settings:</b> your PC's name as shown to phones, the receive folder, language, theme, whether to start with Windows, whether to accept everything without asking, and the names of devices you mark as trusted.</li>
+        <li><b>Settings:</b> your PC's name as shown to phones, the receive folder, language, theme (dark or blue), whether to start with Windows, whether to keep a shortcut on your desktop, whether to accept everything without asking, the names of devices you mark as trusted, and the names and Bluetooth addresses of phones you save so Sharlyx can reach them over Bluetooth.</li>
         <li><b>History:</b> for each transfer, when it happened, which phone it was with, the file names and sizes, where received files were saved, and any text you received. You can clear the history in the app at any time.</li>
       </ul>
-      <p>Uninstalling Sharlyx and deleting that AppData folder removes its settings and history. Your received files stay in your Downloads folder until you delete them.</p>
+      <p>When you uninstall Sharlyx, Windows deletes its app data folder, with its settings and history. Your received files stay in your Downloads folder until you delete them.</p>
 
       <h2>Checking for updates</h2>
-      <p>Only when you click <b>Check now</b> in About, Sharlyx reads a small file with the latest version number from this website (sharlyx.github.io, hosted by GitHub). Nothing about you or your files is sent; like any website visit, GitHub sees your IP address. Sharlyx never checks on its own.</p>
+      <p>The Microsoft Store version gets its updates from the Microsoft Store; <b>Check now</b> in About opens Sharlyx's page in the Store. Other versions, only when you click <b>Check now</b>, read a small file with the latest version number from this website (sharlyx.github.io, hosted by GitHub). Nothing about you or your files is sent; like any website visit, GitHub sees your IP address. Sharlyx never checks on its own.</p>
 
       <h2>Permissions</h2>
-      <p>Sharlyx uses your local network, Bluetooth, USB devices, Windows notifications, a Windows Firewall rule for receiving, and, only if you turn it on, starting with Windows. Each one is used only for the purposes above.</p>
+      <p>Sharlyx uses your local network, Wi-Fi, Bluetooth, USB devices, Windows notifications, a Windows Firewall rule for receiving, a shortcut on your desktop (you can remove it in Settings), and, only if you turn it on, starting with Windows. Each one is used only for the purposes above.</p>
 
       <h2>The phone side</h2>
       <p>On the phone, transfers use Quick Share, which is part of Android and comes from Google or the phone's maker. Their own privacy policies cover how it works on your phone. Sharlyx is an independent app and isn't affiliated with Google. Quick Share is a trademark of Google LLC.</p>
@@ -75,54 +76,55 @@
 
     <section id="ar" class="ar" lang="ar" dir="rtl">
       <h1>سياسة الخصوصية</h1>
-      <p class="date">سارية من 7 ديسمبر 2026</p>
+      <p class="date">سارية اعتبارًا من 10 ديسمبر 2026</p>
 
-      <p>Sharlyx برنامج لويندوز ينقل الملفات بين كمبيوترك وجوالات أندرويد. وهو مسوّى عشان تظل ملفاتك ومعلوماتك على أجهزتك. هالصفحة توضح وش يتعامل معاه البرنامج وليش.</p>
+      <p>Sharlyx برنامج لنظام ويندوز ينقل الملفات بين الكمبيوتر وجوالات أندرويد، وقد صُمّم لتبقى ملفاتك ومعلوماتك على أجهزتك. توضّح هذه السياسة ما يتعامل معه البرنامج والغرض من ذلك.</p>
 
       <h2>باختصار</h2>
       <ul>
-        <li>ما فيه حسابات ولا تسجيل دخول.</li>
-        <li>البرنامج ما عنده سيرفرات. ملفاتك تنتقل مباشرة من جهاز للثاني، على شبكتك أو بالكيبل.</li>
-        <li>ما فيه تتبع ولا إحصائيات ولا إعلانات. والبرنامج ما يجمع بياناتك الشخصية ولا يبيعها ولا يعطيها لأحد.</li>
+        <li>لا توجد حسابات ولا تسجيل دخول.</li>
+        <li>ليس للبرنامج خوادم؛ إذ تنتقل ملفاتك مباشرة من جهاز إلى آخر، عبر شبكتك أو عبر الكيبل.</li>
+        <li>لا تحليلات ولا تتبّع ولا إعلانات. ولا يجمع البرنامج بياناتك الشخصية ولا يبيعها ولا يشاركها مع أحد.</li>
       </ul>
 
       <h2>على شبكتك المحلية</h2>
       <ul>
-        <li><b>اسم كمبيوترك:</b> البرنامج يعلن اسم كمبيوترك على شبكتك عشان جوالاتك تلقاه. والجوالات القريبة تعلن أسماءها بنفس الطريقة، والبرنامج يعرضها لك.</li>
-        <li><b>البلوتوث:</b> وقت الإرسال، البرنامج يستخدم البلوتوث منخفض الطاقة (BLE) عشان ينبّه الجوالات القريبة تطلع. الإشارة فيها رقم عشوائي، مو اسمك ولا أي بيانات شخصية.</li>
-        <li><b>النقل:</b> الملفات والنصوص تنتقل مباشرة بين كمبيوترك والجوال، ومشفّرة ببروتوكول Quick Share. ورمز PIN يطلع على الشاشتين عشان تتأكد إنك متصل بالجهاز الصح. وما يمر شي على صانعي البرنامج ولا على أي جهة ثانية.</li>
-        <li><b>رمز QR:</b> لما تختار ترسل برمز QR، الرمز فيه مفتاح يُستخدم مرة وحدة، بس عشان يوصل جوالك بكمبيوترك.</li>
+        <li><b>اسم الكمبيوتر:</b> يعلن البرنامج اسم كمبيوترك على شبكتك المحلية لتتمكّن جوالاتك من العثور عليه، وتعلن الجوالات القريبة أسماءها بالطريقة نفسها فيعرضها البرنامج لك.</li>
+        <li><b>البلوتوث:</b> أثناء الإرسال، يستخدم البرنامج البلوتوث منخفض الطاقة (BLE) لتنبيه الجوالات القريبة كي تظهر. وتحمل الإشارة معرّفًا عشوائيًا، لا اسمك ولا أي بيانات شخصية.</li>
+        <li><b>عند عدم وجود شبكة مشتركة:</b> إن لم يكن الكمبيوتر والجوال على الشبكة نفسها، يتصل البرنامج بالجوال عبر البلوتوث. وقد يفتح الجوال بعد ذلك نقطة اتصال واي فاي للنقل، فينضم إليها الكمبيوتر لهذه العملية فقط، ثم يحذف ويندوز هذه الشبكة عند انتهاء النقل. وتبقى الملفات منتقلة مباشرة بين الجهازين.</li>
+        <li><b>النقل:</b> تنتقل الملفات والنصوص مباشرة بين الكمبيوتر والجوال، مشفّرةً ببروتوكول Quick Share. ويظهر رمز تحقق (PIN) على الشاشتين لتتأكد من اتصالك بالجهاز الصحيح. ولا يمرّ شيء عبر مطوّري البرنامج ولا عبر أي جهة أخرى.</li>
+        <li><b>رمز QR:</b> عند اختيارك الإرسال برمز QR، يحمل الرمز مفتاحًا يُستخدم مرة واحدة، لربط جوالك بالكمبيوتر فقط.</li>
       </ul>
 
-      <h2>بالكيبل</h2>
-      <p>لما تشبّك جوالك وتسمح بنقل الملفات، البرنامج يقرا قائمة الصور والفيديوات والمستندات وصورها المصغّرة، بس عشان يعرضها لك. وما ينسخ إلا الملفات اللي تختارها، للمجلد اللي حددته.</p>
+      <h2>عبر الكيبل</h2>
+      <p>عند توصيل جوالك والسماح بنقل الملفات، يقرأ البرنامج قائمة الصور ومقاطع الفيديو والمستندات وصورها المصغّرة، لعرضها عليك فقط. ولا ينسخ إلا الملفات التي تختارها، إلى المجلد الذي تحدّده.</p>
 
-      <h2>اللي ينحفظ على كمبيوترك</h2>
-      <p><b>الملفات اللي تستقبلها</b> تنحفظ في المجلد اللي تختاره، والافتراضي هو <code dir="ltr">C:\Users\&lt;اسمك&gt;\Downloads\Sharlyx</code>.</p>
-      <p>وغيرها، البرنامج يحفظ ملفين صغار خاصين فيه، على كمبيوترك بس، في <code dir="ltr">C:\Users\&lt;اسمك&gt;\AppData\Roaming\Sharlyx</code>:</p>
+      <h2>ما يُحفظ على الكمبيوتر</h2>
+      <p><b>الملفات المستلمة</b> تُحفظ في المجلد الذي تختاره، والمجلد الافتراضي هو <code dir="ltr">C:\Users\&lt;اسمك&gt;\Downloads\Sharlyx</code>.</p>
+      <p>ويحتفظ البرنامج كذلك بملفين صغيرين خاصّين به، على كمبيوترك فقط، في مجلد بيانات البرنامج:</p>
       <ul>
-        <li><b>الإعدادات:</b> اسم كمبيوترك اللي يطلع للجوالات، ومجلد الاستقبال، واللغة، والوضع الليلي أو النهاري، وهل يشتغل مع ويندوز، وهل يقبل كل شي بدون سؤال، وأسماء الأجهزة اللي اعتمدتها.</li>
-        <li><b>السجل:</b> لكل عملية نقل: وقتها، وأي جوال، وأسماء الملفات وأحجامها، ووين انحفظت الملفات اللي استقبلتها، وأي نص استقبلته. وتقدر تمسح السجل من البرنامج متى ما تبي.</li>
+        <li><b>الإعدادات:</b> اسم الكمبيوتر الظاهر للجوالات، ومجلد الاستقبال، واللغة، والمظهر (الداكن أو الأزرق)، وتشغيل البرنامج مع ويندوز من عدمه، والاحتفاظ باختصار على سطح المكتب من عدمه، وقبول كل ما يصل دون سؤال من عدمه، وأسماء الأجهزة التي تعتمدها موثوقة، وأسماء الجوالات التي تحفظها وعناوين البلوتوث الخاصة بها ليتمكّن البرنامج من الوصول إليها عبر البلوتوث.</li>
+        <li><b>السجل:</b> لكل عملية نقل: وقتها، والجوال الذي تمّت معه، وأسماء الملفات وأحجامها، ومكان حفظ الملفات المستلمة، وأي نص استلمته. ويمكنك مسح السجل من البرنامج في أي وقت.</li>
       </ul>
-      <p>ولو شلت البرنامج ومسحت مجلد AppData هذا، تروح الإعدادات والسجل. أما الملفات اللي استقبلتها فتظل في مجلد التنزيلات لين تمسحها بنفسك.</p>
+      <p>عند إزالة تثبيت البرنامج، يحذف ويندوز مجلد بياناته بما فيه من إعدادات وسجل. أما الملفات المستلمة فتبقى في مجلد التنزيلات إلى أن تحذفها بنفسك.</p>
 
       <h2>التحقق من التحديثات</h2>
-      <p>بس لما تضغط <b>تحقق الآن</b> في صفحة "حول"، البرنامج يقرا ملف صغير فيه رقم آخر إصدار من هالموقع (sharlyx.github.io، مستضاف على GitHub). ما يرسل أي شي عنك ولا عن ملفاتك؛ ومثل أي زيارة لموقع، GitHub يشوف عنوان الـ IP حقك. والبرنامج ما يتحقق بروحه أبداً.</p>
+      <p>تحصل نسخة متجر مايكروسوفت على تحديثاتها من المتجر، ويفتح زر <b>تحقق الآن</b> في صفحة «حول» صفحة البرنامج في المتجر. أما النسخ الأخرى، فعند الضغط على <b>تحقق الآن</b> فقط، تقرأ ملفًا صغيرًا يحتوي على رقم أحدث إصدار من هذا الموقع (sharlyx.github.io، المستضاف لدى GitHub). ولا يُرسَل أي شيء عنك أو عن ملفاتك؛ وكما في زيارة أي موقع، يرى GitHub عنوان IP الخاص بك. ولا يتحقق البرنامج من التحديثات من تلقاء نفسه أبدًا.</p>
 
       <h2>الصلاحيات</h2>
-      <p>البرنامج يستخدم شبكتك المحلية، والبلوتوث، وأجهزة USB، وإشعارات ويندوز، وقاعدة في جدار حماية ويندوز عشان يقدر يستقبل. ويشتغل مع ويندوز بس إذا فعّلت هالخيار. وكل صلاحية تُستخدم بس للأغراض اللي فوق.</p>
+      <p>يستخدم البرنامج شبكتك المحلية، والواي فاي، والبلوتوث، وأجهزة USB، وإشعارات ويندوز، وقاعدة في جدار حماية ويندوز ليتمكّن من الاستقبال، واختصارًا على سطح المكتب يمكنك إزالته من الإعدادات، والتشغيل مع ويندوز إذا فعّلت هذا الخيار فقط. وتُستخدم كل صلاحية للأغراض المذكورة أعلاه فقط.</p>
 
-      <h2>جهة الجوال</h2>
-      <p>في الجوال، النقل يصير عن طريق Quick Share، وهو جزء من أندرويد ومن قوقل أو الشركة المصنعة للجوال. وطريقة عمله في جوالك تخضع لسياسات الخصوصية حقتهم. Sharlyx برنامج مستقل وما له علاقة بقوقل. وQuick Share علامة تجارية لشركة Google LLC.</p>
+      <h2>من جهة الجوال</h2>
+      <p>يتم النقل في الجوال عبر Quick Share، وهو جزء من أندرويد ويأتي من Google أو من الشركة المصنّعة للجوال، وتخضع طريقة عمله على جوالك لسياسات الخصوصية الخاصة بهما. وSharlyx برنامج مستقل لا يرتبط بشركة Google. وQuick Share علامة تجارية لشركة Google LLC.</p>
 
       <h2>الأطفال</h2>
-      <p>البرنامج ما يجمع معلومات شخصية من أحد، ومنهم الأطفال.</p>
+      <p>لا يجمع البرنامج معلومات شخصية من أي أحد، بمن فيهم الأطفال.</p>
 
       <h2>التغييرات</h2>
-      <p>إذا تغيّرت هالسياسة، بننشر النسخة الجديدة في هالصفحة بتاريخ جديد.</p>
+      <p>إذا تغيّرت هذه السياسة، ستُنشر النسخة الجديدة في هذه الصفحة بتاريخ جديد.</p>
 
       <h2>التواصل</h2>
-      <p>لأي سؤال عن هالسياسة، افتح موضوع (Issue) في <a href="https://github.com/sharlyx/.github/issues">github.com/sharlyx/.github/issues</a>.</p>
+      <p>لأي استفسار حول هذه السياسة، افتح موضوعًا (Issue) في <a href="https://github.com/sharlyx/.github/issues">github.com/sharlyx/.github/issues</a>.</p>
     </section>
   </main>
 
